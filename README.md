@@ -67,17 +67,6 @@ src/
 
 ---
 
-## 📌 Example Workflow
-
-1. Register products.
-2. Add products to the menu.
-3. Display the available menu.
-4. Create a new order.
-5. Select products from the menu.
-6. Calculate and display the final total.
-
----
-
 ## 👥 Team
 
 | Name | Role |
